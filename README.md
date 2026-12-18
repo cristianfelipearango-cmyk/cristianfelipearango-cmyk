@@ -1,6 +1,6 @@
 # Hola, soy Cristian 👋
 
-Estudiante de Ingeniería de Sistemas en la Universidad del Valle (Colombia). Me gusta construir software que la gente use de verdad, y estoy buscando prácticas en desarrollo de software.
+Estudiante de Tecnología en Desarrollo de Software en la Universidad del Valle (Colombia). Me gusta construir software que la gente use de verdad, y estoy buscando prácticas en desarrollo de software.
 
 ## Proyectos
 
